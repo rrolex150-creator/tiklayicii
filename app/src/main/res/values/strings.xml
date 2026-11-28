@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Metin Farm Bot</string>
+    <string name="acc_label">Metin Farm Bot (dokunma)</string>
+    <string name="acc_desc">Botun oyunda senin yerine ekrana dokunabilmesi ve kaydırabilmesi için gerekir. Ekrandaki yazıları okumaz.</string>
+</resources>
